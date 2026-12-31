@@ -1,62 +1,67 @@
 <!-- aqua:managed-readme -->
+<!-- aqua:metadata .aqua/portfolio-metadata.json schema=1 -->
 <!-- aqua:previous-readme e11dbce02884f7f75bedcd19c2502a78d5405fd5 -->
 <div align="center">
 
-# 💻 coding
-
-<a href="https://chromewebstore.google.com/detail/ihemjdjhpfjjmemggbpdpiajijhaonbi"><img src="https://raw.githubusercontent.com/chimataraghuram/Aqua/main/public/images/brand/aqua-logo.png" alt="Aqua" width="220" /></a>
-
-Maintained by the Aqua extension
-
-<p>
-  <a href="https://chromewebstore.google.com/detail/ihemjdjhpfjjmemggbpdpiajijhaonbi"><img src="https://img.shields.io/badge/Get_Aqua_Extension-Chrome_Web_Store-0ea5e9?style=for-the-badge&logo=googlechromewebstore&logoColor=white" alt="Get Aqua extension from Chrome Web Store" /></a>
-</p>
-
-<p>
-  <a href="https://leetcode.com/"><img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
-  <a href="https://www.geeksforgeeks.org/"><img src="https://img.shields.io/badge/GEEKSFORGEEKS-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" /></a>
-  <a href="https://www.codechef.com/"><img src="https://img.shields.io/badge/CODECHEF-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
-  <a href="https://www.hackerrank.com/"><img src="https://img.shields.io/badge/HACKERRANK-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank" /></a>
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Total%20Solved-1-0284c7?style=flat-square" alt="Total Solved" />
-  <img src="https://img.shields.io/badge/Easy-1-00b8a3?style=flat-square" alt="Easy" />
-  <img src="https://img.shields.io/badge/Medium-0-ffc01e?style=flat-square" alt="Medium" />
-  <img src="https://img.shields.io/badge/Hard-0-ff375f?style=flat-square" alt="Hard" />
-  <img src="https://img.shields.io/badge/Python-1-3776ab?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Last%20Synced-2026--12--20-65a30d?style=flat-square" alt="Last Synced" />
-</p>
-
-> 🚀 A centralized, multi-platform repository for Coding solutions across **LeetCode**, **HackerRank**, **GeeksforGeeks**, and **CodeChef**.
+<p align="center"><img src=".aqua/portfolio-header.svg" alt="Aqua-powered coding portfolio header" /></p>
+<p><a href="https://leetcode.com/problemset/"><strong>🟠 LeetCode</strong></a> · <a href="https://www.geeksforgeeks.org/explore"><strong>🟢 GeeksforGeeks</strong></a> · <a href="https://www.codechef.com/practice"><strong>🟤 CodeChef</strong></a> · <a href="https://www.hackerrank.com/dashboard"><strong>🟩 HackerRank</strong></a></p>
+<p><a href="https://chromewebstore.google.com/detail/ihemjdjhpfjjmemggbpdpiajijhaonbi">Get Aqua Extension · Chrome Web Store ↗</a></p>
 
 </div>
 
 ---
 
-<h3 align="center">📊 Platforms & Progress</h3>
+<p align="center"><img src=".aqua/coding-overview.svg" alt="Coding overview with solved count, primary language and streak statistics" /></p>
 
-<table align="center">
+<details><summary>Accessible coding overview data</summary>
+
+| Statistic | Value |
+| --- | ---: |
+| Problems solved | **1** |
+| Primary language | **Python** |
+| Current streak | **0 days** |
+| Longest streak | **1 days** |
+
+</details>
+
+---
+
+<h3>🌐 Platforms &amp; Progress</h3>
+
+<table width="100%">
+<tr><th align="left">Platform</th><th align="right">Solved</th><th align="left">Share of solved</th><th align="left">Status</th><th align="left">Directory</th></tr>
+<tr><td><strong>LeetCode</strong></td><td align="right">1</td><td><code>██████████</code> 100.0%</td><td><strong>🟢 Active</strong></td><td><a href="LeetCode/">LeetCode/ ↗</a></td></tr>
+<tr><td><strong>GeeksforGeeks</strong></td><td align="right">0</td><td><code>░░░░░░░░░░</code> 0.0%</td><td><span>⚪ No solutions yet</span></td><td><a href="GeeksforGeeks/">GeeksforGeeks/ ↗</a></td></tr>
+<tr><td><strong>CodeChef</strong></td><td align="right">0</td><td><code>░░░░░░░░░░</code> 0.0%</td><td><span>⚪ No solutions yet</span></td><td><a href="CodeChef/">CodeChef/ ↗</a></td></tr>
+<tr><td><strong>HackerRank</strong></td><td align="right">0</td><td><code>░░░░░░░░░░</code> 0.0%</td><td><span>⚪ No solutions yet</span></td><td><a href="HackerRank/">HackerRank/ ↗</a></td></tr>
+</table>
+
+---
+
+<table width="100%">
 <tr>
-<td align="center" valign="top">
-
-| Platform | Directory | Solved | Status |
-| :--- | :--- | ---: | :--- |
-| <img src="https://raw.githubusercontent.com/chimataraghuram/Aqua/main/public/images/platforms/leetcode.png" width="16" height="16" align="absmiddle" alt="" /> **LeetCode** | [`LeetCode/`](LeetCode/) | 1 | 🟢 Active |
-
-</td>
-<td align="center" valign="top">
-
-| Difficulty | Solved | Ratio | Progress |
-| :--- | ---: | ---: | :--- |
-| 🟢 Easy | 1 | 100.0% | `██████` |
-| 🟡 Medium | 0 | 0.0% | `░░░░░░` |
-| 🔴 Hard | 0 | 0.0% | `░░░░░░` |
-| 🏆 Total | 1 | 100.0% | Python |
-
-</td>
+<td width="50%" valign="top"><img src=".aqua/difficulty-distribution.svg" alt="Difficulty distribution donut chart with Easy, Medium, Hard and Unknown counts" width="100%" /></td>
+<td width="50%" valign="top"><img src=".aqua/language-progress.svg" alt="Programming language counts and coloured progress bars" width="100%" /></td>
 </tr>
 </table>
+
+<details><summary>Accessible difficulty &amp; language data</summary>
+
+<table width="100%">
+<tr><th align="left">Difficulty</th><th align="right">Solved</th><th align="right">Ratio</th></tr>
+<tr><td>🟢 Easy</td><td align="right"><strong>1</strong></td><td align="right">100.0%</td></tr>
+<tr><td>🟡 Medium</td><td align="right"><strong>0</strong></td><td align="right">0.0%</td></tr>
+<tr><td>🔴 Hard</td><td align="right"><strong>0</strong></td><td align="right">0.0%</td></tr>
+<tr><td>⚪ Unknown</td><td align="right"><strong>0</strong></td><td align="right">0.0%</td></tr>
+<tr><td><strong>🏆 Total</strong></td><td align="right"><strong>1</strong></td><td align="right"><strong>100.0%</strong></td></tr>
+</table>
+
+<table width="100%">
+<tr><th align="left">Language</th><th align="right">Problems</th><th align="right">Ratio</th><th align="left">Progress</th></tr>
+<tr><td><strong>Python</strong></td><td align="right">1</td><td align="right">100.0%</td><td>`██████`</td></tr>
+</table>
+</details>
+
 
 ---
 
@@ -64,20 +69,59 @@ Maintained by the Aqua extension
 
 <p align="center"><img src=".aqua/coding-activity.svg" alt="Daily accepted problems over the previous 12 months" /></p>
 
-<table align="center">
-<tr><th>Active Coding Days (last 12 months)</th><th>Current Coding Streak</th><th>Longest Coding Streak</th></tr>
-<tr><td align="center">1</td><td align="center">1 days</td><td align="center">1 days</td></tr>
-</table>
+<details><summary>Accessible activity statistics</summary>
+
+| Statistic | Value |
+| --- | ---: |
+| Active coding days (last 12 months) | **1** |
+| Current coding streak | **0 days** |
+| Longest coding streak | **1 days** |
+
+</details>
 
 <p align="center">Counts unique problems with recorded acceptance dates across supported platforms. Calendar time zone: Asia/Calcutta. Streaks use all recorded dates.</p>
 
 ---
 
-<h3 align="center">📚 Solved Problems Catalog</h3>
+<p align="center"><img src=".aqua/coding-milestones.svg" alt="Coding milestones from 1 through 10,000 with achieved states and next milestone progress" /></p>
+<details><summary>Accessible milestone data</summary>
+
+| Milestone | Status |
+| ---: | :--- |
+| 1 | ✅ Solved |
+| 10 | 🎯 Next |
+| 25 | 🔒 Upcoming |
+| 50 | 🔒 Upcoming |
+| 100 | 🔒 Upcoming |
+| 250 | 🔒 Upcoming |
+| 500 | 🔒 Upcoming |
+| 1,000 | 🔒 Upcoming |
+| 2,000 | 🔒 Upcoming |
+| 5,000 | 🔒 Upcoming |
+| 10,000 | 🔒 Upcoming |
+
+Next milestone: **10 problems** — 9 remaining.
+
+</details>
+
+---
+
+<h3>⚡ Recently Solved</h3>
+
+<table width="100%">
+<tr><th>#</th><th align="left">Problem</th><th>Platform</th><th>Difficulty</th><th>Language</th><th>Solved on</th><th>Solution</th></tr>
+<tr><td align="center">1</td><td><a href="https://leetcode.com/problems/roman-to-integer/">13. Roman to Integer ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟢 Easy</kbd></td><td><kbd>🐍 Python</kbd></td><td>20 Dec 2026</td><td><a href="LeetCode/0013-roman-to-integer/0013-roman-to-integer.py">View code ↗</a></td></tr>
+</table>
+
+---
+
+<h3>📚 Solved Problems Catalog <code>1 Problems</code></h3>
+
+<p>Explore my coding solutions across platforms, languages and difficulty levels.</p>
 
 <h4 align="center">Smart Problem Search</h4>
 
-<p align="center">Open the full catalog and use your browser’s Find command to look up a problem by name.</p>
+<p align="center">Expand the complete catalog and use <kbd>Ctrl + F</kbd> (Windows/Linux) or <kbd>Cmd + F</kbd> (Mac) to find a problem by name or number.</p>
 
 <div align="center">
 <table align="center">
@@ -91,7 +135,7 @@ Maintained by the Aqua extension
 <tr><td align="center">
 
 <details>
-<summary align="center">Easy (1)</summary>
+<summary align="center">🟢 Easy (1)</summary>
 
 | Solution | Platform |
 | :--- | :---: |
@@ -121,7 +165,7 @@ Maintained by the Aqua extension
 <tr><td align="center">
 
 <details>
-<summary align="center">Python (1)</summary>
+<summary align="center">🐍 Python (1)</summary>
 
 | Solution | Platform |
 | :--- | :---: |
@@ -139,53 +183,70 @@ Maintained by the Aqua extension
 </table>
 </div>
 
----
-
 <div align="center">
 <table align="center">
 <tr><td align="center">
 
 <details>
-<summary align="center">Click to view all 1 solved problems</summary>
+<summary align="center">Browse by Platform</summary>
 
 <table align="center">
 <tr>
 <td valign="top">
 
-| # | Problem | Platform | Difficulty | Solution | Tags |
-| ---: | --- | --- | --- | --- | --- |
-| 1 | [13. Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | LeetCode | <kbd>🟢 Easy</kbd> | [Python](LeetCode/0013-roman-to-integer/0013-roman-to-integer.py) | — |
-
-</td>
-</tr>
-</table>
-
-</details>
-
-</td></tr>
-</table>
-</div>
-
----
-
-<div align="center">
-<table align="center">
-<tr><td align="center">
-
-<details>
-<summary align="center">🏷️ Click to browse problems by Platform</summary>
-
-<table align="center">
-<tr>
-<td valign="top">
-
-#### LeetCode
+#### 🟠 [LeetCode](LeetCode/)
 
 | Problem | Solution |
 | --- | --- |
 | [13. 13. Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | [Python](LeetCode/0013-roman-to-integer/0013-roman-to-integer.py) |
 
 </td>
+<td valign="top">
+
+#### 🟢 [GeeksforGeeks](GeeksforGeeks/)
+
+No solved problems recorded for this platform yet. Browse the [GeeksforGeeks directory](GeeksforGeeks/) when solutions are added.
+
+</td>
+<td valign="top">
+
+#### 🟤 [CodeChef](CodeChef/)
+
+No solved problems recorded for this platform yet. Browse the [CodeChef directory](CodeChef/) when solutions are added.
+
+</td>
+<td valign="top">
+
+#### 🟩 [HackerRank](HackerRank/)
+
+No solved problems recorded for this platform yet. Browse the [HackerRank directory](HackerRank/) when solutions are added.
+
+</td>
+</tr>
+</table>
+
+</details>
+
+</td></tr>
+</table>
+</div>
+
+<div align="center">
+<table align="center">
+<tr><td align="center">
+
+<details>
+<summary align="center">View All 1 Solved Problems</summary>
+
+<table align="center">
+<tr>
+<td valign="top">
+
+| # | Problem | Platform | Difficulty | Language | Solved on | Solution | Tags |
+| ---: | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [13. Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | LeetCode | <kbd>🟢 Easy</kbd> | Python | 20 Dec 2026 | [Python](LeetCode/0013-roman-to-integer/0013-roman-to-integer.py) | — |
+
+</td>
 </tr>
 </table>
 
@@ -199,18 +260,14 @@ Maintained by the Aqua extension
 
 <div align="center">
 
-<a href="https://chromewebstore.google.com/detail/ihemjdjhpfjjmemggbpdpiajijhaonbi"><img src="https://raw.githubusercontent.com/chimataraghuram/Aqua/main/public/images/brand/aqua-logo.png" alt="Aqua" width="240" /></a>
+<hr>
 
-### Managed & Auto-Synced by [Aqua](https://github.com/chimataraghuram/Aqua) extension
+<p><strong>Maintained by <a href="https://github.com/chimataraghuram/Aqua">Aqua</a></strong><br><sub>Automated coding portfolio for students & developers.</sub></p>
 
-*⚡ Solve More. Code More. Manage Less ⚡*
+<p><a href="https://chromewebstore.google.com/detail/ihemjdjhpfjjmemggbpdpiajijhaonbi">🧩 Get Aqua Extension ↗</a> &nbsp;·&nbsp; <a href="https://github.com/chimataraghuram/Aqua">◉ Aqua on GitHub ↗</a></p>
 
-<p>
-  <a href="https://chromewebstore.google.com/detail/ihemjdjhpfjjmemggbpdpiajijhaonbi"><img src="https://img.shields.io/badge/Get_Aqua_Extension-Chrome_Web_Store-0ea5e9?style=for-the-badge&logo=googlechromewebstore&logoColor=white" alt="Get Aqua extension from Chrome Web Store" /></a>
-</p>
+<p><em>⌘ Solve More. Code More. Manage Less.</em></p>
 
----
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=700&amp;size=14&amp;pause=10000&amp;color=EF4444&amp;center=true&amp;vCenter=true&amp;width=240&amp;height=28&amp;lines=COOKED+BY+AQUA+%E2%9D%A4%EF%B8%8F" alt="COOKED BY AQUA ❤️" />
+<strong>COOKED BY AQUA ❤️</strong>
 
 </div>
